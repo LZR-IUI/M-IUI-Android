@@ -1,12 +1,12 @@
 {
-  "versionCode": 113,
-  "versionName": "1.0.6",
+  "versionCode": 114,
+  "versionName": "1.0.7",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.6/apk/M-IUI-1.0.6.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.6/M-IUI-1.0.6.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.7/apk/M-IUI-1.0.7.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.7/M-IUI-1.0.7.apk"
   ],
   "size": 244555,
-  "sha256": "19a4e5c301e48b07cb71746398f977fefbadbed4911d1e2089d1774bd230de28",
-  "notes": "新增：选背景图后先进入裁剪界面，单指拖动、双指或滑杆缩放，自己决定保留画面哪一块，点「完成」才保存。修复：深色皮肤下左右两个悬浮圆钮原来是一块半透明深圆，压在浅色背景图上很突兀，改成和底部控制栏同一套玻璃（同透明度公式、同模糊、亮边），透出底图。",
+  "sha256": "8f24915824c2ed4a316c78a1690bd7af95fe624045bf853911814a838e08909d",
+  "notes": "深色模式壁纸按原比例铺满（不再只露左上角）；深色皮肤配浅色壁纸时，顶部那条压暗的边去掉；更新弹窗新增「后台更新」和「跳过此版本」。",
   "publishedAt": "2026-12-06"
 }
