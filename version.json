@@ -1,12 +1,12 @@
 {
-  "versionCode": 111,
-  "versionName": "1.0.4",
+  "versionCode": 112,
+  "versionName": "1.0.5",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.4/apk/M-IUI-1.0.4.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.4/M-IUI-1.0.4.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.5/apk/M-IUI-1.0.5.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.5/M-IUI-1.0.5.apk"
   ],
   "size": 240459,
-  "sha256": "1562895add3898894a6d4943621743efa0804630299735bc96972cae215b6482",
-  "notes": "新增：跨设备数据同步（收藏 / 歌单 / 文件夹 / 设置）。用自己的 GitHub 私有仓库当中转站，手机和电脑填同一个仓库 + 同步码即可互通，换机、重装后一键拉回。修复：两端字段不完全一致时被误判成改动、导致反复上传和删除顶回。优化：本地备份只保留最近 3 份，不再无限堆积。",
+  "sha256": "fb95fe213bf7d6f6f4d63d972ad7e14eba419a1d39f943573c3953ca3d4b6696",
+  "notes": "新增：数据同步弹窗里加了「粘贴」按钮，手机上点一下就把剪贴板里的令牌填进去。安卓 WebView 关掉了长按，系统粘贴菜单出不来，之前只能靠输入法凑合。调整：手机端不再参与外观设置同步，玻璃浓度这类参数在两端量纲不同，同步会导致两边的滑杆互相覆盖。",
   "publishedAt": "2026-12-06"
 }
