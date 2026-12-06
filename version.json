@@ -1,12 +1,12 @@
 {
-  "versionCode": 112,
-  "versionName": "1.0.5",
+  "versionCode": 113,
+  "versionName": "1.0.6",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.5/apk/M-IUI-1.0.5.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.5/M-IUI-1.0.5.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.6/apk/M-IUI-1.0.6.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.6/M-IUI-1.0.6.apk"
   ],
-  "size": 240459,
-  "sha256": "fb95fe213bf7d6f6f4d63d972ad7e14eba419a1d39f943573c3953ca3d4b6696",
-  "notes": "新增：数据同步弹窗里加了「粘贴」按钮，手机上点一下就把剪贴板里的令牌填进去。安卓 WebView 关掉了长按，系统粘贴菜单出不来，之前只能靠输入法凑合。调整：手机端不再参与外观设置同步，玻璃浓度这类参数在两端量纲不同，同步会导致两边的滑杆互相覆盖。",
+  "size": 244555,
+  "sha256": "19a4e5c301e48b07cb71746398f977fefbadbed4911d1e2089d1774bd230de28",
+  "notes": "新增：选背景图后先进入裁剪界面，单指拖动、双指或滑杆缩放，自己决定保留画面哪一块，点「完成」才保存。修复：深色皮肤下左右两个悬浮圆钮原来是一块半透明深圆，压在浅色背景图上很突兀，改成和底部控制栏同一套玻璃（同透明度公式、同模糊、亮边），透出底图。",
   "publishedAt": "2026-12-06"
 }
