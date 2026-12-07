@@ -1,12 +1,12 @@
 {
-  "versionCode": 114,
-  "versionName": "1.0.7",
+  "versionCode": 115,
+  "versionName": "1.0.8",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.7/apk/M-IUI-1.0.7.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.7/M-IUI-1.0.7.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.8/apk/M-IUI-1.0.8.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.8/M-IUI-1.0.8.apk"
   ],
   "size": 244555,
-  "sha256": "a5bb28d4499b5dd2084dff6efb1b3b5731f1325c3e907c780ff1c1bb674f405c",
-  "notes": "深色模式壁纸按原比例铺满，不再只露左上角；深色皮肤配浅色壁纸时顶部那条压暗的边去掉；更新弹窗新增「后台更新」和「跳过此版本」；换壁纸裁剪更稳，超大图或解不动的图会自动降采样，不再出现一片黑。",
-  "publishedAt": "2026-12-06"
+  "sha256": "4ece688bb32b70fda1dfd92bc821429d460ce2e99654a4a6d8b4e2fa677daf62",
+  "notes": "1. 修复听歌时偶发的「呲呲」电流噪音：以前不管律动开没开，播放时都会把声音接管进 WebAudio 图（48kHz 重采样 + 小缓冲），在部分机器上会出爆音；现在只有手动打开「音乐律动」才会接管，默认走系统原生播放。\n2. 律动开启时改用大缓冲（latencyHint=playback），并给频谱绘制限到 40fps，减少主线程抢占音频线程。",
+  "publishedAt": "2026-12-07"
 }
