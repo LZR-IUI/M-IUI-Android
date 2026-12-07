@@ -1,12 +1,12 @@
 {
-  "versionCode": 115,
-  "versionName": "1.0.8",
+  "versionCode": 116,
+  "versionName": "1.0.9",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.8/apk/M-IUI-1.0.8.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.8/M-IUI-1.0.8.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.9/apk/M-IUI-1.0.9.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.9/M-IUI-1.0.9.apk"
   ],
-  "size": 244555,
-  "sha256": "4ece688bb32b70fda1dfd92bc821429d460ce2e99654a4a6d8b4e2fa677daf62",
-  "notes": "1. 修复听歌时偶发的「呲呲」电流噪音：以前不管律动开没开，播放时都会把声音接管进 WebAudio 图（48kHz 重采样 + 小缓冲），在部分机器上会出爆音；现在只有手动打开「音乐律动」才会接管，默认走系统原生播放。\n2. 律动开启时改用大缓冲（latencyHint=playback），并给频谱绘制限到 40fps，减少主线程抢占音频线程。",
+  "size": 248651,
+  "sha256": "bb29d05f427af7cad89b604bd21eb18ba42876168596e17eae2561cc1f55b7e2",
+  "notes": "1. 修复网易云歌单导入只进来前 10 首的问题：歌单详情接口不登录只回 10 首，现在改用 trackIds 全量清单 + 批量歌曲详情补齐（一次 100 首），顺序按原歌单。\n2. 歌单里的时长字段兼容两套接口命名，导入后显示正常。",
   "publishedAt": "2026-12-07"
 }
