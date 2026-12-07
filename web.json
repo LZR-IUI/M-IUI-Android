@@ -1,10 +1,10 @@
 {
   "v": 2,
-  "code": 118,
-  "name": "1.0.11",
+  "code": 117,
+  "name": "1.0.10",
   "nativeApi": 1,
-  "dex": "5ada8bd0cc7a6f892f5209a190158762060f103878dcf7fea59759322086770f",
-  "notes": "测试：只改界面文案，验证增量更新只下载变化文件",
+  "dex": "00e22f44862aff9420f5a83f58614e350c7bb51eac70a75702fa350a91d14dfd",
+  "notes": "",
   "total": 215266.0,
   "files": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "name": "index.html",
-      "sha": "03323ba8fa779259016547bc9607a7c66aaa8321e2a078be528849a68a8cb948",
+      "sha": "c8421b9c76e37bfd00b258ccbd910bc5dd8020f03f75f25a960e37fc017d5dcf",
       "size": 27174
     },
     {
