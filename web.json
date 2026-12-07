@@ -1,0 +1,36 @@
+{
+  "v": 2,
+  "code": 117,
+  "name": "1.0.10",
+  "nativeApi": 1,
+  "dex": "5ada8bd0cc7a6f892f5209a190158762060f103878dcf7fea59759322086770f",
+  "notes": "新增增量更新：以后小版本只下载改动的界面资源，不用重下整个包",
+  "total": 215266.0,
+  "files": [
+    {
+      "name": "app.js",
+      "sha": "d89050009fa1a5d679affd2334e171e04e86c18be343a705674a2767c4badea0",
+      "size": 101429
+    },
+    {
+      "name": "index.html",
+      "sha": "c8421b9c76e37bfd00b258ccbd910bc5dd8020f03f75f25a960e37fc017d5dcf",
+      "size": 27174
+    },
+    {
+      "name": "style.css",
+      "sha": "b9fd6cbc78ec21abd0da78ce0aab7110134d3bc93fbbaa3a3e113d4825f2ca14",
+      "size": 67008
+    },
+    {
+      "name": "sync-bundle.js",
+      "sha": "75a41b7d59e3c94f5a6c6b0e7ca1562653acc8bd08d95b6a90c8b2fee6aa2426",
+      "size": 10063
+    },
+    {
+      "name": "sync-ui.js",
+      "sha": "680cf97c49c8d0dc8e5e989e5d90ccb4a2378499b82185944f99ba975a32c3df",
+      "size": 9592
+    }
+  ]
+}
