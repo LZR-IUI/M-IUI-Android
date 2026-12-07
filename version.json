@@ -1,12 +1,12 @@
 {
-  "versionCode": 118,
-  "versionName": "1.0.11",
+  "versionCode": 117,
+  "versionName": "1.0.10",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.11/apk/M-IUI-1.0.11.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.11/M-IUI-1.0.11.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.10/apk/M-IUI-1.0.10.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.10/M-IUI-1.0.10.apk"
   ],
-  "size": 248651,
-  "sha256": "c44252a50237510d93d5ee1c7eaaebfe774f10999d7567c4b559b93932738353",
-  "notes": "测试：只改界面文案，验证增量更新只下载变化文件",
+  "size": 252747,
+  "sha256": "2991afe963c72c7c94b681b7e84051b219192ea1caf4f5c498d440bbf61f0fa4",
+  "notes": "新增增量更新：以后小版本只下载改动的界面资源，不用重下整个包",
   "publishedAt": "2026-12-07"
 }
