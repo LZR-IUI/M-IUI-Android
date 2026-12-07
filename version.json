@@ -1,12 +1,12 @@
 {
-  "versionCode": 116,
-  "versionName": "1.0.9",
+  "versionCode": 117,
+  "versionName": "1.0.10",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.9/apk/M-IUI-1.0.9.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.9/M-IUI-1.0.9.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.10/apk/M-IUI-1.0.10.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.10/M-IUI-1.0.10.apk"
   ],
   "size": 248651,
-  "sha256": "bb29d05f427af7cad89b604bd21eb18ba42876168596e17eae2561cc1f55b7e2",
-  "notes": "1. 修复网易云歌单导入只进来前 10 首的问题：歌单详情接口不登录只回 10 首，现在改用 trackIds 全量清单 + 批量歌曲详情补齐（一次 100 首），顺序按原歌单。\n2. 歌单里的时长字段兼容两套接口命名，导入后显示正常。",
+  "sha256": "514d1adbc0f259917763d69c825a2fbc4689fa073682af0bb0a1a9398e99c0f4",
+  "notes": "新增增量更新：以后小版本只下载改动的界面资源，不用重下整个包",
   "publishedAt": "2026-12-07"
 }
