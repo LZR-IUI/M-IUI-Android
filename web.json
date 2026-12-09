@@ -1,21 +1,21 @@
 {
   "v": 2,
-  "code": 117,
-  "name": "1.0.10",
+  "code": 118,
+  "name": "1.0.11",
   "nativeApi": 1,
-  "dex": "e1aae10fe33578d291bdc6b6e27fc72c5678f6adee44dabe2468e423d98fe9e2",
-  "notes": "",
-  "total": 215266.0,
+  "dex": "f4a42a9ad7503d0e2741d95921856cd3864ae4a9f7f44d883b93373e360a98f8",
+  "notes": "新增「自然过渡」：淡出淡入，切歌不再硬切；修前台服务启动超时闪退",
+  "total": 217769.0,
   "files": [
     {
       "name": "app.js",
-      "sha": "d89050009fa1a5d679affd2334e171e04e86c18be343a705674a2767c4badea0",
-      "size": 101429
+      "sha": "533247b7b0650d22fb5e3df3a5215175a04444137ee9b7d4b8356cb0671d573e",
+      "size": 103624
     },
     {
       "name": "index.html",
-      "sha": "c8421b9c76e37bfd00b258ccbd910bc5dd8020f03f75f25a960e37fc017d5dcf",
-      "size": 27174
+      "sha": "fe8254f2d3a2444d0430da5861e9dee598c1931bd62f5dee27323f544b6185ca",
+      "size": 27482
     },
     {
       "name": "style.css",
