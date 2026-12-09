@@ -1,12 +1,12 @@
 {
-  "versionCode": 120,
-  "versionName": "1.0.13",
+  "versionCode": 121,
+  "versionName": "1.0.14",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.13/apk/M-IUI-1.0.13.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.13/M-IUI-1.0.13.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.14/apk/M-IUI-1.0.14.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.14/M-IUI-1.0.14.apk"
   ],
   "size": 252747,
-  "sha256": "d70f0671ab4acbfeb8a7a2b6089c0962729d31a12f0ce8574570f14945490b42",
-  "notes": "修「长时间不重开 App 就收不到更新提示」：回到前台也会补查一次（半小时限流）；资源补丁生效后如果整包版本更高，仍然会把整包更新提示出来",
+  "sha256": "1e795958e510ed4433ba768686ce7e44b3bfcdb9c10e4688c3e350d90b0bcae7",
+  "notes": "搜索结果改为原唱优先：歌名完全一致、多音源都收录的歌手排前面，翻唱/伴奏/DJ/现场版降权；不再按音源分段排列",
   "publishedAt": "2026-12-09"
 }
