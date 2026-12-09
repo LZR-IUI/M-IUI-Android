@@ -1,21 +1,21 @@
 {
   "v": 2,
-  "code": 118,
-  "name": "1.0.11",
+  "code": 119,
+  "name": "1.0.12",
   "nativeApi": 1,
   "dex": "f4a42a9ad7503d0e2741d95921856cd3864ae4a9f7f44d883b93373e360a98f8",
-  "notes": "新增「自然过渡」：淡出淡入，切歌不再硬切；修前台服务启动超时闪退",
-  "total": 217769.0,
+  "notes": "自然过渡升级为真交叠：尾段由影子音轨接着放，下一首同时淡入，两首歌重叠约 2 秒，中间不再有空档",
+  "total": 220163.0,
   "files": [
     {
       "name": "app.js",
-      "sha": "533247b7b0650d22fb5e3df3a5215175a04444137ee9b7d4b8356cb0671d573e",
-      "size": 103624
+      "sha": "b2fa3ee24f5eb914d99897cf3bb8c4b9cd3cc11c47ff91ab7c1b6c00ec609728",
+      "size": 106006
     },
     {
       "name": "index.html",
-      "sha": "fe8254f2d3a2444d0430da5861e9dee598c1931bd62f5dee27323f544b6185ca",
-      "size": 27482
+      "sha": "a7a1d8977e0f989fc450eb6735b47416636486df9483a8a3daaf7d83bf7acd55",
+      "size": 27494
     },
     {
       "name": "style.css",
