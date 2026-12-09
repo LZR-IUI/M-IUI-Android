@@ -1,12 +1,12 @@
 {
-  "versionCode": 117,
-  "versionName": "1.0.10",
+  "versionCode": 118,
+  "versionName": "1.0.11",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.10/apk/M-IUI-1.0.10.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.10/M-IUI-1.0.10.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.11/apk/M-IUI-1.0.11.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.11/M-IUI-1.0.11.apk"
   ],
   "size": 252747,
-  "sha256": "2991afe963c72c7c94b681b7e84051b219192ea1caf4f5c498d440bbf61f0fa4",
-  "notes": "新增增量更新：以后小版本只下载改动的界面资源，不用重下整个包",
-  "publishedAt": "2026-12-07"
+  "sha256": "b36b1e8a45d13a060ccfd683c37322fba46c828e8f54d1b112086df894891c21",
+  "notes": "新增「自然过渡」：一首快放完时淡出、下一首淡入，切歌不再硬切（设置里可关）；修掉前台服务启动超时导致的偶发闪退",
+  "publishedAt": "2026-12-09"
 }
