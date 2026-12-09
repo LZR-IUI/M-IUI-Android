@@ -1,12 +1,12 @@
 {
-  "versionCode": 118,
-  "versionName": "1.0.11",
+  "versionCode": 119,
+  "versionName": "1.0.12",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.11/apk/M-IUI-1.0.11.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.11/M-IUI-1.0.11.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.12/apk/M-IUI-1.0.12.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.12/M-IUI-1.0.12.apk"
   ],
   "size": 252747,
-  "sha256": "b36b1e8a45d13a060ccfd683c37322fba46c828e8f54d1b112086df894891c21",
-  "notes": "新增「自然过渡」：一首快放完时淡出、下一首淡入，切歌不再硬切（设置里可关）；修掉前台服务启动超时导致的偶发闪退",
+  "sha256": "58e932dd0212b19fd6467e66bd8d72c54b9c3107de67e2b201eec5fe58085b70",
+  "notes": "自然过渡升级为真交叠：尾段由影子音轨接着放，下一首同时淡入，两首歌重叠约 2 秒，中间不再有空档",
   "publishedAt": "2026-12-09"
 }
