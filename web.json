@@ -1,20 +1,20 @@
 {
   "v": 2,
-  "code": 120,
-  "name": "1.0.13",
+  "code": 121,
+  "name": "1.0.14",
   "nativeApi": 1,
   "dex": "7da891575bf9faedde94bf2743751b471597ea0e86f87727ef5fab02d0fddf00",
-  "notes": "回前台补查更新（半小时限流）；补丁生效后仍会提示整包更新",
-  "total": 220163.0,
+  "notes": "搜索结果改为原唱优先：歌名完全一致、多音源都收录的歌手排前面，翻唱/伴奏/DJ/现场版降权；不再按音源分段排列",
+  "total": 221757.0,
   "files": [
     {
       "name": "app.js",
-      "sha": "b2fa3ee24f5eb914d99897cf3bb8c4b9cd3cc11c47ff91ab7c1b6c00ec609728",
-      "size": 106006
+      "sha": "2ec110a8b73301659f4d7c736e56843e9ba8d1ca1ed761f7c5c803f0f9020bb8",
+      "size": 107600
     },
     {
       "name": "index.html",
-      "sha": "677a2f72fffe2200e122e8dcfc0af403e3f8020e6949c682a454e0a555458f79",
+      "sha": "d78c82ab604c49b8b86b69d91e7d013f26962df5e860d99ee26e08fa6c8cefb7",
       "size": 27494
     },
     {
