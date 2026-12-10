@@ -1,26 +1,26 @@
 {
   "v": 2,
-  "code": 121,
-  "name": "1.0.14",
-  "nativeApi": 1,
-  "dex": "7da891575bf9faedde94bf2743751b471597ea0e86f87727ef5fab02d0fddf00",
-  "notes": "搜索结果改为原唱优先：歌名完全一致、多音源都收录的歌手排前面，翻唱/伴奏/DJ/现场版降权；不再按音源分段排列",
-  "total": 221757.0,
+  "code": 122,
+  "name": "1.0.15",
+  "nativeApi": 2,
+  "dex": "bc988156500bb3961455e5f975e4ad55cb8df723228b03c19a9ad8572a97fa72",
+  "notes": "播放队列按顺序预载接下来 3 首到手机本地，队列里已备好的显示绿点；记录每首播放次数，听满 10 遍自动转常驻缓存，以后直接读本地文件，不再解析地址也不用重新下载",
+  "total": 225225.0,
   "files": [
     {
       "name": "app.js",
-      "sha": "2ec110a8b73301659f4d7c736e56843e9ba8d1ca1ed761f7c5c803f0f9020bb8",
-      "size": 107600
+      "sha": "ad9b0bd0b1a646c1d96bda979ed29b87d706dd845f16ec27433949094abb4867",
+      "size": 110916
     },
     {
       "name": "index.html",
-      "sha": "d78c82ab604c49b8b86b69d91e7d013f26962df5e860d99ee26e08fa6c8cefb7",
+      "sha": "954b88748b73fc1b73f18b4e1a9e298b0ee681aa0edbd91aca7b5a8003d10cf2",
       "size": 27494
     },
     {
       "name": "style.css",
-      "sha": "b9fd6cbc78ec21abd0da78ce0aab7110134d3bc93fbbaa3a3e113d4825f2ca14",
-      "size": 67008
+      "sha": "73a05c7e4e67634f3fe30db8061ab16e6f6ce024fabe961efc6a2002c6132714",
+      "size": 67160
     },
     {
       "name": "sync-bundle.js",
