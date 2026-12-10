@@ -1,26 +1,26 @@
 {
   "v": 2,
-  "code": 122,
-  "name": "1.0.15",
-  "nativeApi": 2,
-  "dex": "bc988156500bb3961455e5f975e4ad55cb8df723228b03c19a9ad8572a97fa72",
-  "notes": "播放队列按顺序预载接下来 3 首到手机本地，队列里已备好的显示绿点；记录每首播放次数，听满 10 遍自动转常驻缓存，以后直接读本地文件，不再解析地址也不用重新下载",
-  "total": 225225.0,
+  "code": 123,
+  "name": "1.0.16",
+  "nativeApi": 3,
+  "dex": "b2cda36c0066a21b6bfb6d795ea0552768bda1a276278de509f9c30efa156eba",
+  "notes": "新增：长按底部封面打开「本地缓存」面板，能看到所有已缓存歌曲（常驻/预载）、可一键全部播放、可单条删除；收藏列表显示听歌次数和缓存绿点；缓存文件带歌名歌手索引，早期缓存播一次即可识别。修复：极少数情况下重复拉起前台服务导致启动被系统判定超时。",
+  "total": 230703.0,
   "files": [
     {
       "name": "app.js",
-      "sha": "ad9b0bd0b1a646c1d96bda979ed29b87d706dd845f16ec27433949094abb4867",
-      "size": 110916
+      "sha": "b08fef263c9add31bd6c3cdf691db6229501b0eaf875ac77d3be1ff0e4c9ef0b",
+      "size": 115151
     },
     {
       "name": "index.html",
-      "sha": "954b88748b73fc1b73f18b4e1a9e298b0ee681aa0edbd91aca7b5a8003d10cf2",
+      "sha": "4a1e790a25df12a0854a47971ceca854700c540751f757124bc52de62c25f2d4",
       "size": 27494
     },
     {
       "name": "style.css",
-      "sha": "73a05c7e4e67634f3fe30db8061ab16e6f6ce024fabe961efc6a2002c6132714",
-      "size": 67160
+      "sha": "933551864f10fddd707a689ae2fdb9b6341ee680e43bd2d10b8c77658ee25128",
+      "size": 68403
     },
     {
       "name": "sync-bundle.js",
