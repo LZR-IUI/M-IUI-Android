@@ -1,12 +1,12 @@
 {
-  "versionCode": 121,
-  "versionName": "1.0.14",
+  "versionCode": 122,
+  "versionName": "1.0.15",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.14/apk/M-IUI-1.0.14.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.14/M-IUI-1.0.14.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.15/apk/M-IUI-1.0.15.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.15/M-IUI-1.0.15.apk"
   ],
-  "size": 252747,
-  "sha256": "1e795958e510ed4433ba768686ce7e44b3bfcdb9c10e4688c3e350d90b0bcae7",
-  "notes": "搜索结果改为原唱优先：歌名完全一致、多音源都收录的歌手排前面，翻唱/伴奏/DJ/现场版降权；不再按音源分段排列",
-  "publishedAt": "2026-12-09"
+  "size": 256843,
+  "sha256": "1d334747cf64a261d0ff8cb827cee7a242416a3adbefe1e72d1a9bfcfee841be",
+  "notes": "播放队列按顺序预载接下来 3 首到手机本地，队列里已备好的显示绿点；记录每首播放次数，听满 10 遍自动转常驻缓存，以后直接读本地文件，不再解析地址也不用重新下载",
+  "publishedAt": "2026-12-10"
 }
