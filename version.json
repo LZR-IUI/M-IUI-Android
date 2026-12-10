@@ -1,12 +1,12 @@
 {
-  "versionCode": 122,
-  "versionName": "1.0.15",
+  "versionCode": 123,
+  "versionName": "1.0.16",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.15/apk/M-IUI-1.0.15.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.15/M-IUI-1.0.15.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.16/apk/M-IUI-1.0.16.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.16/M-IUI-1.0.16.apk"
   ],
-  "size": 256843,
-  "sha256": "1d334747cf64a261d0ff8cb827cee7a242416a3adbefe1e72d1a9bfcfee841be",
-  "notes": "播放队列按顺序预载接下来 3 首到手机本地，队列里已备好的显示绿点；记录每首播放次数，听满 10 遍自动转常驻缓存，以后直接读本地文件，不再解析地址也不用重新下载",
+  "size": 260939,
+  "sha256": "44567e78d70d231f612814300c952a5bd103dae360eb6ada67ffcdb70a12d533",
+  "notes": "新增：长按底部封面打开「本地缓存」面板，能看到所有已缓存歌曲（常驻/预载）、可一键全部播放、可单条删除；收藏列表显示听歌次数和缓存绿点；缓存文件带歌名歌手索引，早期缓存播一次即可识别。修复：极少数情况下重复拉起前台服务导致启动被系统判定超时。",
   "publishedAt": "2026-12-10"
 }
