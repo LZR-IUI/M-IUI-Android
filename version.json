@@ -1,12 +1,12 @@
 {
-  "versionCode": 129,
-  "versionName": "1.0.22",
+  "versionCode": 130,
+  "versionName": "1.0.23",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.22/apk/M-IUI-1.0.22.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.22/M-IUI-1.0.22.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.23/apk/M-IUI-1.0.23.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.23/M-IUI-1.0.23.apk"
   ],
   "size": 265035,
-  "sha256": "f880c19baef516bbdb589c7e51c7a53c3557d5f10ed3474c2749197eaa8b5af0",
-  "notes": "通知栏播放卡片改版：文字自动跟随系统字号与深浅色，上一首/播放/下一首放大到 42/54/42dp 并改为纯图标无底色，收藏移到右下角；封面加载兼容咪咕 .webp 404 时回退 .jpg。",
+  "sha256": "7abb737f686ba850aa76b7aa125a85f53ca6e5af0ba9f0aca7188f931dee953b",
+  "notes": "通知卡片微调：左上角应用图标换成音乐音符（系统头部图标位，App 无法删除）；文字与图标颜色改为按封面明暗自动黑/白，避免 MIUI 用封面当底色时看不清；标题列加最小宽度，防止被按钮挤成省略号。",
   "publishedAt": "2026-12-11"
 }
