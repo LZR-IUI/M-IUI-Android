@@ -1,12 +1,12 @@
 {
-  "versionCode": 135,
-  "versionName": "1.0.28",
+  "versionCode": 136,
+  "versionName": "1.0.29",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.28/apk/M-IUI-1.0.28.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.28/M-IUI-1.0.28.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.29/apk/M-IUI-1.0.29.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.29/M-IUI-1.0.29.apk"
   ],
   "size": 269517,
-  "sha256": "39e680df367314291041c9f165fe20acef8a1627649b0d55630a310defc12ff0",
-  "notes": "通知栏回到系统媒体卡：去掉自绘底板，卡片背景完全交给系统；不显示应用图标行；四个按键（上一首/播放暂停/下一首/收藏）",
+  "sha256": "404fae8c7c8b1c677430847c2904d380b8b7b7d1bd12db16f02e2dcf3afe126e",
+  "notes": "通知卡片恢复收藏键：卡片改为透明底自绘布局（不画底板，底色交给系统），新增收藏星标（实心=已收藏/描边=未收藏，点击即收藏或取消），恢复进度条与玻璃圆底播放键",
   "publishedAt": "2026-12-11"
 }
