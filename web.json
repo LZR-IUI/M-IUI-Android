@@ -1,26 +1,26 @@
 {
   "v": 2,
-  "code": 126,
-  "name": "1.0.19",
-  "nativeApi": 5,
-  "dex": "34f08191055698d75df57e5fe4e6d4f2f5f153c30a7115832442f49b1788758c",
-  "notes": "后台自动切歌彻底修复：原生按墙钟推算播放位置、每秒主动驱动网页判断、检测到没声音自动恢复/跳过；修复启动瞬间崩溃",
-  "total": 232355.0,
+  "code": 127,
+  "name": "1.0.20",
+  "nativeApi": 6,
+  "dex": "c55140d2acc6ccecfc34d835a86984540249929cf1b7d446e9b5002152fe25a6",
+  "notes": "后台切歌：修掉淡出后空等 ended 的死路；WebView 渲染进程提到最高优先级；播放期间持有 CPU 唤醒锁；设置里新增后台日志与电池设置入口",
+  "total": 234280.0,
   "files": [
     {
       "name": "app.js",
-      "sha": "90f1210233337e5c81345fbe382e985c7c085a290d7d22ae61dbb28c58330279",
-      "size": 116382
+      "sha": "8094e71ee0e0dce46158a66ff3820052c6b26b1ff8f57feb02fca57b062697e4",
+      "size": 117549
     },
     {
       "name": "index.html",
-      "sha": "ce5fa93126ec0317670535cf7e178e96fcdb9a771e46c23f85b068cee21c2d2d",
-      "size": 27593
+      "sha": "1efebcc6153358c7c3dff383861d103d7188aab127d7d1cd3179df6f2a54d324",
+      "size": 28077
     },
     {
       "name": "style.css",
-      "sha": "91079a90a2b1048856a4f90b776c4caf8d5101a22bbf92c2259bbc1f39c9d2d4",
-      "size": 68725
+      "sha": "9311118733fc675a7338decb6f3544435915cc48a7d84d005e90aa5c75041a23",
+      "size": 68999
     },
     {
       "name": "sync-bundle.js",
