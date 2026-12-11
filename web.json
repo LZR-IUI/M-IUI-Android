@@ -2,9 +2,9 @@
   "v": 2,
   "code": 129,
   "name": "1.0.22",
-  "nativeApi": 6,
-  "dex": "808219f8d87a5b1b3c46c7dd3f83d6090d5b799cb7bad95263494598b64f06ad",
-  "notes": "",
+  "nativeApi": 7,
+  "dex": "ef8dde7970ef515232e0aba1e0e5b0eb2f780b96ba0e5439cb4dbb0f171fbb49",
+  "notes": "通知栏播放卡片改版：文字自动跟随系统字号与深浅色，上一首/播放/下一首放大到 42/54/42dp 并改为纯图标无底色，收藏移到右下角；封面加载兼容咪咕 .webp 404 时回退 .jpg。",
   "total": 233940.0,
   "files": [
     {
