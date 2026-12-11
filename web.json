@@ -1,20 +1,20 @@
 {
   "v": 2,
-  "code": 132,
-  "name": "1.0.25",
-  "nativeApi": 10,
-  "dex": "7315c1208203369efc05e232b29a09be51e9c155253bb4d1759c9b4f3c7a8b72",
-  "notes": "通知头部图标隐藏：小图标改为全透明（音符不再显示），底色 alpha 设为最低值，只保留系统自带的那层圆形底衬。其余布局与玻璃质感不变。",
-  "total": 233940.0,
+  "code": 134,
+  "name": "1.0.27",
+  "nativeApi": 12,
+  "dex": "b7de019f4f16808000afd9f8870bdb44db0311c22e59c64667c42dbb1bbddac9",
+  "notes": "通知卡片颜色不再跟随系统：配色改为只认 App 自己的深浅（设置里切深/浅立刻同步），并给卡片加自绘底板，系统通知背景是黑是白都不影响可读性。字号仍跟随系统。恢复自制玻璃卡片布局。",
+  "total": 233965.0,
   "files": [
     {
       "name": "app.js",
-      "sha": "ec3044ca6138b728f1164d8bf90174acd934b1ffd6697c7dbc9cea29bf2cd57e",
-      "size": 117529
+      "sha": "2a33ed77f8e534600256789a21c68276d93104cf8b810ae3d0c79f739e2bc1c0",
+      "size": 117554
     },
     {
       "name": "index.html",
-      "sha": "14e78070f0fb0f3766748286f01beb423843426bc59ddea69fdafb05d70cc11d",
+      "sha": "7f0b8f38d0284f6019a67aa4d5c9ece7dd78acc9859d77aef1237e3c028b6905",
       "size": 27757
     },
     {
