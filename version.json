@@ -1,12 +1,12 @@
 {
-  "versionCode": 125,
-  "versionName": "1.0.18",
+  "versionCode": 126,
+  "versionName": "1.0.19",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.18/apk/M-IUI-1.0.18.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.18/M-IUI-1.0.18.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.19/apk/M-IUI-1.0.19.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.19/M-IUI-1.0.19.apk"
   ],
   "size": 260939,
-  "sha256": "f6785eddcd8a2d5fc4b15afdaa23bff16a0245add73dd8a50d5e68b9d62b28b8",
-  "notes": "修复后台不自动切歌（原生+网页双看门狗）；搜索源 token 失效自动重新解析",
+  "sha256": "8db128aead63b759f6d36a940ebc73781705c834c9d00a84753d6628c51b6da5",
+  "notes": "后台自动切歌彻底修复：原生按墙钟推算播放位置、每秒主动驱动网页判断、检测到没声音自动恢复/跳过；修复启动瞬间崩溃",
   "publishedAt": "2026-12-11"
 }
