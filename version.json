@@ -1,12 +1,12 @@
 {
-  "versionCode": 132,
-  "versionName": "1.0.25",
+  "versionCode": 134,
+  "versionName": "1.0.27",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.25/apk/M-IUI-1.0.25.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.25/M-IUI-1.0.25.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.27/apk/M-IUI-1.0.27.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.27/M-IUI-1.0.27.apk"
   ],
-  "size": 265275,
-  "sha256": "fdfd6ffe1ba5ac958fd0fa39b4066f554a59df7c87cbe5875ef833018e9e499f",
-  "notes": "通知头部图标隐藏：小图标改为全透明（音符不再显示），底色 alpha 设为最低值，只保留系统自带的那层圆形底衬。其余布局与玻璃质感不变。",
+  "size": 269517,
+  "sha256": "2bfa931ebcde22df0253d5c78a0a7dbf195ee4f2a3d7dc2d2c863b13a52bfe25",
+  "notes": "通知卡片颜色不再跟随系统：配色改为只认 App 自己的深浅（设置里切深/浅立刻同步），并给卡片加自绘底板，系统通知背景是黑是白都不影响可读性。字号仍跟随系统。恢复自制玻璃卡片布局。",
   "publishedAt": "2026-12-11"
 }
