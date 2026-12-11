@@ -1,12 +1,12 @@
 {
-  "versionCode": 130,
-  "versionName": "1.0.23",
+  "versionCode": 131,
+  "versionName": "1.0.24",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.23/apk/M-IUI-1.0.23.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.23/M-IUI-1.0.23.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.24/apk/M-IUI-1.0.24.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.24/M-IUI-1.0.24.apk"
   ],
-  "size": 265035,
-  "sha256": "7abb737f686ba850aa76b7aa125a85f53ca6e5af0ba9f0aca7188f931dee953b",
-  "notes": "通知卡片微调：左上角应用图标换成音乐音符（系统头部图标位，App 无法删除）；文字与图标颜色改为按封面明暗自动黑/白，避免 MIUI 用封面当底色时看不清；标题列加最小宽度，防止被按钮挤成省略号。",
+  "size": 265275,
+  "sha256": "c67b356b081a9c59719d7cb643c022bf21599e3083885e30457a0d4e3779d63e",
+  "notes": "通知卡片改为玻璃质感：去掉全部紫色，播放键改半透明玻璃圆底（浅/深自动切换），进度条改文字色填充，收藏取消彩色，图标底色改中性灰。封面 60dp 圆角 17，按钮 42/54/42，收藏 30dp。",
   "publishedAt": "2026-12-11"
 }
