@@ -1,20 +1,20 @@
 {
   "v": 2,
-  "code": 125,
-  "name": "1.0.18",
-  "nativeApi": 4,
-  "dex": "c6d3c9f6290c2bd2458eecd95e35bf97821e06813a87ca51b1684cc498c094c4",
-  "notes": "修复后台不自动切歌（原生+网页双看门狗）；搜索源 token 失效自动重新解析",
-  "total": 232073.0,
+  "code": 126,
+  "name": "1.0.19",
+  "nativeApi": 5,
+  "dex": "34f08191055698d75df57e5fe4e6d4f2f5f153c30a7115832442f49b1788758c",
+  "notes": "后台自动切歌彻底修复：原生按墙钟推算播放位置、每秒主动驱动网页判断、检测到没声音自动恢复/跳过；修复启动瞬间崩溃",
+  "total": 232355.0,
   "files": [
     {
       "name": "app.js",
-      "sha": "e77d712011f6275a39a0f706c2503b11b66b6db3bb435f97debda11105c41179",
-      "size": 116100
+      "sha": "90f1210233337e5c81345fbe382e985c7c085a290d7d22ae61dbb28c58330279",
+      "size": 116382
     },
     {
       "name": "index.html",
-      "sha": "7eac41e7e38c6d3d3f2cb603c505fc33075cf2c46d41c6828f0488771f129eed",
+      "sha": "ce5fa93126ec0317670535cf7e178e96fcdb9a771e46c23f85b068cee21c2d2d",
       "size": 27593
     },
     {
