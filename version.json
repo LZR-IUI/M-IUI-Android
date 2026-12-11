@@ -1,12 +1,12 @@
 {
-  "versionCode": 127,
-  "versionName": "1.0.20",
+  "versionCode": 128,
+  "versionName": "1.0.21",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.20/apk/M-IUI-1.0.20.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.20/M-IUI-1.0.20.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.21/apk/M-IUI-1.0.21.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.21/M-IUI-1.0.21.apk"
   ],
   "size": 265035,
-  "sha256": "4c88632258b9d31ea7a780dcc18cfe706f8e37e26e60432eca9e7993dd748097",
-  "notes": "后台切歌：修掉淡出后空等 ended 的死路；WebView 渲染进程提到最高优先级；播放期间持有 CPU 唤醒锁；设置里新增后台日志与电池设置入口",
+  "sha256": "a969bf65d036d6fce5cabceb51505de62421666528d7b08ee7f21c211c84a197",
+  "notes": "下线自然过渡（歌尾淡入淡出/影子交叠）：切歌改为顺序硬切，不再有淡出后空等的可能",
   "publishedAt": "2026-12-11"
 }
