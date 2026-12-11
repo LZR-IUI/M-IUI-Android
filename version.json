@@ -1,12 +1,12 @@
 {
-  "versionCode": 126,
-  "versionName": "1.0.19",
+  "versionCode": 127,
+  "versionName": "1.0.20",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.19/apk/M-IUI-1.0.19.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.19/M-IUI-1.0.19.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.20/apk/M-IUI-1.0.20.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.20/M-IUI-1.0.20.apk"
   ],
-  "size": 260939,
-  "sha256": "8db128aead63b759f6d36a940ebc73781705c834c9d00a84753d6628c51b6da5",
-  "notes": "后台自动切歌彻底修复：原生按墙钟推算播放位置、每秒主动驱动网页判断、检测到没声音自动恢复/跳过；修复启动瞬间崩溃",
+  "size": 265035,
+  "sha256": "4c88632258b9d31ea7a780dcc18cfe706f8e37e26e60432eca9e7993dd748097",
+  "notes": "后台切歌：修掉淡出后空等 ended 的死路；WebView 渲染进程提到最高优先级；播放期间持有 CPU 唤醒锁；设置里新增后台日志与电池设置入口",
   "publishedAt": "2026-12-11"
 }
