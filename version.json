@@ -1,12 +1,12 @@
 {
-  "versionCode": 128,
-  "versionName": "1.0.21",
+  "versionCode": 129,
+  "versionName": "1.0.22",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.21/apk/M-IUI-1.0.21.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.21/M-IUI-1.0.21.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.22/apk/M-IUI-1.0.22.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.22/M-IUI-1.0.22.apk"
   ],
   "size": 265035,
-  "sha256": "a969bf65d036d6fce5cabceb51505de62421666528d7b08ee7f21c211c84a197",
-  "notes": "下线自然过渡（歌尾淡入淡出/影子交叠）：切歌改为顺序硬切，不再有淡出后空等的可能",
+  "sha256": "af66acb6b9ddd3cb12947f199980d602a6677b2ae0338a2544fdec6a22e40a27",
+  "notes": "通知栏播放卡片改版：文字自动跟随系统字号与深浅色，上一首/播放/下一首放大到 42/54/42dp 并改为纯图标无底色，收藏移到右下角；封面加载兼容咪咕 .webp 404 时回退 .jpg。",
   "publishedAt": "2026-12-11"
 }
