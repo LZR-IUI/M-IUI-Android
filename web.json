@@ -1,26 +1,26 @@
 {
   "v": 2,
-  "code": 123,
-  "name": "1.0.16",
-  "nativeApi": 3,
-  "dex": "b2cda36c0066a21b6bfb6d795ea0552768bda1a276278de509f9c30efa156eba",
-  "notes": "新增：长按底部封面打开「本地缓存」面板，能看到所有已缓存歌曲（常驻/预载）、可一键全部播放、可单条删除；收藏列表显示听歌次数和缓存绿点；缓存文件带歌名歌手索引，早期缓存播一次即可识别。修复：极少数情况下重复拉起前台服务导致启动被系统判定超时。",
-  "total": 230703.0,
+  "code": 125,
+  "name": "1.0.18",
+  "nativeApi": 4,
+  "dex": "c6d3c9f6290c2bd2458eecd95e35bf97821e06813a87ca51b1684cc498c094c4",
+  "notes": "修复后台不自动切歌（原生+网页双看门狗）；搜索源 token 失效自动重新解析",
+  "total": 232073.0,
   "files": [
     {
       "name": "app.js",
-      "sha": "b08fef263c9add31bd6c3cdf691db6229501b0eaf875ac77d3be1ff0e4c9ef0b",
-      "size": 115151
+      "sha": "e77d712011f6275a39a0f706c2503b11b66b6db3bb435f97debda11105c41179",
+      "size": 116100
     },
     {
       "name": "index.html",
-      "sha": "4a1e790a25df12a0854a47971ceca854700c540751f757124bc52de62c25f2d4",
-      "size": 27494
+      "sha": "7eac41e7e38c6d3d3f2cb603c505fc33075cf2c46d41c6828f0488771f129eed",
+      "size": 27593
     },
     {
       "name": "style.css",
-      "sha": "933551864f10fddd707a689ae2fdb9b6341ee680e43bd2d10b8c77658ee25128",
-      "size": 68403
+      "sha": "91079a90a2b1048856a4f90b776c4caf8d5101a22bbf92c2259bbc1f39c9d2d4",
+      "size": 68725
     },
     {
       "name": "sync-bundle.js",
