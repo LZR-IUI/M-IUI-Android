@@ -1,12 +1,12 @@
 {
-  "versionCode": 136,
-  "versionName": "1.0.29",
+  "versionCode": 137,
+  "versionName": "1.0.30",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.29/apk/M-IUI-1.0.29.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.29/M-IUI-1.0.29.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.30/apk/M-IUI-1.0.30.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.30/M-IUI-1.0.30.apk"
   ],
   "size": 269517,
-  "sha256": "404fae8c7c8b1c677430847c2904d380b8b7b7d1bd12db16f02e2dcf3afe126e",
-  "notes": "通知卡片恢复收藏键：卡片改为透明底自绘布局（不画底板，底色交给系统），新增收藏星标（实心=已收藏/描边=未收藏，点击即收藏或取消），恢复进度条与玻璃圆底播放键",
+  "sha256": "e622997a1112dc0028f6a30a23ae52f70c2b38d70725f40b4a922f32f4584efa",
+  "notes": "回退通知卡片到系统媒体卡：不自绘布局、无收藏键，恢复上一版（1.0.28）的显示效果",
   "publishedAt": "2026-12-11"
 }
