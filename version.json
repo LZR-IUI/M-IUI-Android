@@ -1,12 +1,12 @@
 {
-  "versionCode": 134,
-  "versionName": "1.0.27",
+  "versionCode": 135,
+  "versionName": "1.0.28",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.27/apk/M-IUI-1.0.27.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.27/M-IUI-1.0.27.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.28/apk/M-IUI-1.0.28.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.28/M-IUI-1.0.28.apk"
   ],
   "size": 269517,
-  "sha256": "2bfa931ebcde22df0253d5c78a0a7dbf195ee4f2a3d7dc2d2c863b13a52bfe25",
-  "notes": "通知卡片颜色不再跟随系统：配色改为只认 App 自己的深浅（设置里切深/浅立刻同步），并给卡片加自绘底板，系统通知背景是黑是白都不影响可读性。字号仍跟随系统。恢复自制玻璃卡片布局。",
+  "sha256": "39e680df367314291041c9f165fe20acef8a1627649b0d55630a310defc12ff0",
+  "notes": "通知栏回到系统媒体卡：去掉自绘底板，卡片背景完全交给系统；不显示应用图标行；四个按键（上一首/播放暂停/下一首/收藏）",
   "publishedAt": "2026-12-11"
 }
