@@ -1,21 +1,21 @@
 {
   "v": 2,
-  "code": 127,
-  "name": "1.0.20",
+  "code": 128,
+  "name": "1.0.21",
   "nativeApi": 6,
   "dex": "c55140d2acc6ccecfc34d835a86984540249929cf1b7d446e9b5002152fe25a6",
-  "notes": "后台切歌：修掉淡出后空等 ended 的死路；WebView 渲染进程提到最高优先级；播放期间持有 CPU 唤醒锁；设置里新增后台日志与电池设置入口",
-  "total": 234280.0,
+  "notes": "下线自然过渡（歌尾淡入淡出/影子交叠）：切歌改为顺序硬切，不再有淡出后空等的可能",
+  "total": 233940.0,
   "files": [
     {
       "name": "app.js",
-      "sha": "8094e71ee0e0dce46158a66ff3820052c6b26b1ff8f57feb02fca57b062697e4",
-      "size": 117549
+      "sha": "ec3044ca6138b728f1164d8bf90174acd934b1ffd6697c7dbc9cea29bf2cd57e",
+      "size": 117529
     },
     {
       "name": "index.html",
-      "sha": "1efebcc6153358c7c3dff383861d103d7188aab127d7d1cd3179df6f2a54d324",
-      "size": 28077
+      "sha": "5fac2a24b8e22ea73dcb427a2636b58486201c87a720c89303aca969d2950b27",
+      "size": 27757
     },
     {
       "name": "style.css",
