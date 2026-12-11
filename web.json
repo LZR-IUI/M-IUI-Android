@@ -1,10 +1,10 @@
 {
   "v": 2,
-  "code": 128,
-  "name": "1.0.21",
+  "code": 129,
+  "name": "1.0.22",
   "nativeApi": 6,
-  "dex": "c55140d2acc6ccecfc34d835a86984540249929cf1b7d446e9b5002152fe25a6",
-  "notes": "下线自然过渡（歌尾淡入淡出/影子交叠）：切歌改为顺序硬切，不再有淡出后空等的可能",
+  "dex": "808219f8d87a5b1b3c46c7dd3f83d6090d5b799cb7bad95263494598b64f06ad",
+  "notes": "",
   "total": 233940.0,
   "files": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "name": "index.html",
-      "sha": "5fac2a24b8e22ea73dcb427a2636b58486201c87a720c89303aca969d2950b27",
+      "sha": "689daa5cc7921dafcfc78ac2b909cdfa441b1309f8e6e11702af871b8cc59f14",
       "size": 27757
     },
     {
