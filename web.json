@@ -1,21 +1,21 @@
 {
   "v": 2,
-  "code": 139,
-  "name": "1.0.32",
-  "nativeApi": 17,
-  "dex": "ecb5d98b1c0e813dda5f32a1b220821780fd8d6dec58bf150d5df1394af8b740",
-  "notes": "修复后台疯狂切歌：起播成功但马上报错的源不再重置失败计数（真正播过6秒才清零），连续5次快速自动切歌即停住并暂停；原生看门狗连续发3次切歌页面无回应就认输，不再堆积指令在页面苏醒时一次性爆掉",
-  "total": 235800.0,
+  "code": 140,
+  "name": "1.0.33",
+  "nativeApi": 18,
+  "dex": "693ecca067db45ab9f086831e17a5abab028a7a8195020b1e1bcbe3adab2c564",
+  "notes": "修复播到一半自动切歌：以音源声明时长为准，假结尾只原地续播/换源，不跳歌；音源 4xx 不再当音频下发",
+  "total": 238114.0,
   "files": [
     {
       "name": "app.js",
-      "sha": "d89838194b355499bbe6b06be91c91c3eb4037c057434dbecba5c5fa06e64b47",
-      "size": 119389
+      "sha": "76bf15262138f6e755b1c6581d54923bfce320352e456c12ffba57d3c32979bc",
+      "size": 121700
     },
     {
       "name": "index.html",
-      "sha": "2387d530642f71232c812df92640f026d60eb5f0e9fbaf54b9c054a4969dcc2c",
-      "size": 27757
+      "sha": "1da9f2b70e3593c6c1d420d912afa5988de4ab4f47fa52a347b2f17a7752b8c1",
+      "size": 27760
     },
     {
       "name": "style.css",
