@@ -1,12 +1,12 @@
 {
-  "versionCode": 140,
-  "versionName": "1.0.33",
+  "versionCode": 142,
+  "versionName": "1.0.35",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.33/apk/M-IUI-1.0.33.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.33/M-IUI-1.0.33.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.35/apk/M-IUI-1.0.35.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.35/M-IUI-1.0.35.apk"
   ],
   "size": 269517,
-  "sha256": "55837e6ad7ea3bf6f89d61bd7709a34eb7a20dd1fb1d4290fcf1940429dcccb7",
-  "notes": "修复播到一半自动切歌：以音源声明时长为准，假结尾只原地续播/换源，不跳歌；音源 4xx 不再当音频下发",
+  "sha256": "57769c475aef6f9c30b731b80362c86444e45807b60567d2b406ecd979e83472",
+  "notes": "修复后台卡片播放无声/无响应：卡片指令 pause/resume/wake 全链路打通；唤醒回前台自动续播；原生看门狗检测到「进度在走但没声音」时重建音频输出（最多3次）+ 重挂音源（2次），仍无声就原地停下等用户，绝不偷偷跳歌。同步移除会与 Chromium 抢焦点的焦点请求。",
   "publishedAt": "2026-12-14"
 }
