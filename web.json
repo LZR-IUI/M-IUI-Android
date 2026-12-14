@@ -1,21 +1,21 @@
 {
   "v": 2,
-  "code": 140,
-  "name": "1.0.33",
-  "nativeApi": 18,
-  "dex": "693ecca067db45ab9f086831e17a5abab028a7a8195020b1e1bcbe3adab2c564",
-  "notes": "修复播到一半自动切歌：以音源声明时长为准，假结尾只原地续播/换源，不跳歌；音源 4xx 不再当音频下发",
-  "total": 238114.0,
+  "code": 142,
+  "name": "1.0.35",
+  "nativeApi": 20,
+  "dex": "fa24c739c0a67ffcf20b3cb7f60a91a10a4f0e0d4272ac2064732f02c8e058a1",
+  "notes": "修复后台卡片播放无声/无响应：卡片指令 pause/resume/wake 全链路打通；唤醒回前台自动续播；原生看门狗检测到「进度在走但没声音」时重建音频输出（最多3次）+ 重挂音源（2次），仍无声就原地停下等用户，绝不偷偷跳歌。同步移除会与 Chromium 抢焦点的焦点请求。",
+  "total": 239287.0,
   "files": [
     {
       "name": "app.js",
-      "sha": "76bf15262138f6e755b1c6581d54923bfce320352e456c12ffba57d3c32979bc",
-      "size": 121700
+      "sha": "65fbf5eb5da04198824f6deb16495a95d5963da9e602621d968838a0fc51b800",
+      "size": 122876
     },
     {
       "name": "index.html",
-      "sha": "1da9f2b70e3593c6c1d420d912afa5988de4ab4f47fa52a347b2f17a7752b8c1",
-      "size": 27760
+      "sha": "e58b1a9021d77db50fa37c70af9ed93de2bbe08a27b74881d4c810f2ec680505",
+      "size": 27757
     },
     {
       "name": "style.css",
