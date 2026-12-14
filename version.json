@@ -1,12 +1,12 @@
 {
-  "versionCode": 137,
-  "versionName": "1.0.30",
+  "versionCode": 138,
+  "versionName": "1.0.31",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.30/apk/M-IUI-1.0.30.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.30/M-IUI-1.0.30.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.31/apk/M-IUI-1.0.31.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.31/M-IUI-1.0.31.apk"
   ],
   "size": 269517,
-  "sha256": "e622997a1112dc0028f6a30a23ae52f70c2b38d70725f40b4a922f32f4584efa",
-  "notes": "回退通知卡片到系统媒体卡：不自绘布局、无收藏键，恢复上一版（1.0.28）的显示效果",
-  "publishedAt": "2026-12-11"
+  "sha256": "91b8107f2e6ca94d52f32d1230a0504c0420566d14c87cda3718fb9e2be60201",
+  "notes": "修复播放到一半自动切歌：断流不再当成播完（原地从断点续播，同一首最多救2次）；原生看门狗不再对活着的页面外推进度，只在页面被冻住时才外推；自动切歌统一入口去重，避免一次跳两首",
+  "publishedAt": "2026-12-14"
 }
