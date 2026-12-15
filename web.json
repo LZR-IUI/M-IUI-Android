@@ -1,26 +1,26 @@
 {
   "v": 2,
-  "code": 144,
-  "name": "1.0.37",
+  "code": 145,
+  "name": "1.0.38",
   "nativeApi": 20,
   "dex": "fa24c739c0a67ffcf20b3cb7f60a91a10a4f0e0d4272ac2064732f02c8e058a1",
-  "notes": "修复设置面板：外观卡片多了一个闭合标签，导致数据同步和关于被挤出滚动区、一直钉在底部。现在整页正常滚动，数据同步与版本信息在页面末尾。",
-  "total": 236280.0,
+  "notes": "外观页重整：歌曲名跟随主题色；深色下按键图标与 M-IUI logo 纯白；新增背景模糊度滑块；水滴动效加强并常开；毛玻璃默认开启（纯色模式移除）；推荐配色收进主色取色器；音乐源/后台与诊断下移到数据同步之后",
+  "total": 237412.0,
   "files": [
     {
       "name": "app.js",
-      "sha": "0d373453f5330e5a55dcae548f9773bd66f3b590a51449fd469aaa15a0b9ec66",
-      "size": 120893
+      "sha": "6f3a13d5fb8ea45f5490eaa73b0f9a1e194da90842e3f69e09d272c9792fc58d",
+      "size": 121273
     },
     {
       "name": "index.html",
-      "sha": "df992360a7692263438efc95304ac8cbd961a2488a7b302a7cddff66e54e4061",
-      "size": 26894
+      "sha": "7c61a93ce824fa4397aefeaea9b2115463c4ee06ae02d8ce65a7fe0df09ec038",
+      "size": 26582
     },
     {
       "name": "style.css",
-      "sha": "977b871222eecc1ce93825bb204a1be856ad4597023794088c4c08b32dfb9966",
-      "size": 68838
+      "sha": "5b74904ce9822953d86c744858a57dbb31dc9ce6191f4963c365cdb794fd9ca1",
+      "size": 69902
     },
     {
       "name": "sync-bundle.js",
