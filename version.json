@@ -1,12 +1,12 @@
 {
-  "versionCode": 142,
-  "versionName": "1.0.35",
+  "versionCode": 143,
+  "versionName": "1.0.36",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.35/apk/M-IUI-1.0.35.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.35/M-IUI-1.0.35.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.36/apk/M-IUI-1.0.36.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.36/M-IUI-1.0.36.apk"
   ],
   "size": 269517,
-  "sha256": "57769c475aef6f9c30b731b80362c86444e45807b60567d2b406ecd979e83472",
-  "notes": "修复后台卡片播放无声/无响应：卡片指令 pause/resume/wake 全链路打通；唤醒回前台自动续播；原生看门狗检测到「进度在走但没声音」时重建音频输出（最多3次）+ 重挂音源（2次），仍无声就原地停下等用户，绝不偷偷跳歌。同步移除会与 Chromium 抢焦点的焦点请求。",
-  "publishedAt": "2026-12-14"
+  "sha256": "f559b9040db2d8a325f7c15659d0b420214406d49ae56d71a66b057768ae8f63",
+  "notes": "1) 新增断点续播：退出/被系统杀掉时记住当前这首歌与播放位置（含队列、循环模式），下次启动自动接回原位置继续放；退出时是暂停状态的就静默停在原位不出声。2) 配色模式删除双色，界面固定单色（辅色项一并移除）。3) 删除歌词律动（两侧彩色律动条）及其开关、画布与全部相关代码。另修：本地缓存起播的歌补加载歌词。",
+  "publishedAt": "2026-12-15"
 }
