@@ -1,12 +1,12 @@
 {
-  "versionCode": 143,
-  "versionName": "1.0.36",
+  "versionCode": 144,
+  "versionName": "1.0.37",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.36/apk/M-IUI-1.0.36.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.36/M-IUI-1.0.36.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.37/apk/M-IUI-1.0.37.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.37/M-IUI-1.0.37.apk"
   ],
   "size": 269517,
-  "sha256": "f559b9040db2d8a325f7c15659d0b420214406d49ae56d71a66b057768ae8f63",
-  "notes": "1) 新增断点续播：退出/被系统杀掉时记住当前这首歌与播放位置（含队列、循环模式），下次启动自动接回原位置继续放；退出时是暂停状态的就静默停在原位不出声。2) 配色模式删除双色，界面固定单色（辅色项一并移除）。3) 删除歌词律动（两侧彩色律动条）及其开关、画布与全部相关代码。另修：本地缓存起播的歌补加载歌词。",
+  "sha256": "03f481c1e0df35341b8f9d2c0cf8a7652cd7e9e57908686b0336ad4975908d43",
+  "notes": "修复设置面板：外观卡片多了一个闭合标签，导致数据同步和关于被挤出滚动区、一直钉在底部。现在整页正常滚动，数据同步与版本信息在页面末尾。",
   "publishedAt": "2026-12-15"
 }
