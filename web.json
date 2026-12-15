@@ -1,26 +1,26 @@
 {
   "v": 2,
-  "code": 145,
-  "name": "1.0.38",
-  "nativeApi": 20,
-  "dex": "fa24c739c0a67ffcf20b3cb7f60a91a10a4f0e0d4272ac2064732f02c8e058a1",
-  "notes": "外观页重整：歌曲名跟随主题色；深色下按键图标与 M-IUI logo 纯白；新增背景模糊度滑块；水滴动效加强并常开；毛玻璃默认开启（纯色模式移除）；推荐配色收进主色取色器；音乐源/后台与诊断下移到数据同步之后",
-  "total": 237412.0,
+  "code": 146,
+  "name": "1.0.39",
+  "nativeApi": 21,
+  "dex": "6553bdb36399a173a3a0721da7d9562fce05a56850f417069e449e485a3cb27e",
+  "notes": "推荐歌单移除 DJ 与抖音热歌两段（服务端也不再请求）；设置按钮里的歌曲名固定为白色",
+  "total": 236029.0,
   "files": [
     {
       "name": "app.js",
-      "sha": "6f3a13d5fb8ea45f5490eaa73b0f9a1e194da90842e3f69e09d272c9792fc58d",
-      "size": 121273
+      "sha": "ab38f5eb92339656733c42c267118c1dc86c40d07909ef3ca287fba794a6f5ae",
+      "size": 120589
     },
     {
       "name": "index.html",
-      "sha": "7c61a93ce824fa4397aefeaea9b2115463c4ee06ae02d8ce65a7fe0df09ec038",
-      "size": 26582
+      "sha": "dab3e7cc214becaed72d27b959af1df76b162e1d6bb37d6691f6d65dcf0188d8",
+      "size": 25721
     },
     {
       "name": "style.css",
-      "sha": "5b74904ce9822953d86c744858a57dbb31dc9ce6191f4963c365cdb794fd9ca1",
-      "size": 69902
+      "sha": "7a740a3930fe44532c4f9a8c1ca260196205963a4588c5ff573512ea9127e4da",
+      "size": 70064
     },
     {
       "name": "sync-bundle.js",
