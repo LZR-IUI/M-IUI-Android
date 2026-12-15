@@ -1,12 +1,12 @@
 {
-  "versionCode": 145,
-  "versionName": "1.0.38",
+  "versionCode": 146,
+  "versionName": "1.0.39",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.38/apk/M-IUI-1.0.38.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.38/M-IUI-1.0.38.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.39/apk/M-IUI-1.0.39.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.39/M-IUI-1.0.39.apk"
   ],
   "size": 269517,
-  "sha256": "53c75a609ae2f3e936747f9ffae2fcad5949336cfbd8e974c88bd3e8eb8a101e",
-  "notes": "外观页重整：歌曲名跟随主题色；深色下按键图标与 M-IUI logo 纯白；新增背景模糊度滑块；水滴动效加强并常开；毛玻璃默认开启（纯色模式移除）；推荐配色收进主色取色器；音乐源/后台与诊断下移到数据同步之后",
+  "sha256": "96efa07975f8fedc7b896377904ef872299790d0eda39fa2463e60394cf04215",
+  "notes": "推荐歌单移除 DJ 与抖音热歌两段（服务端也不再请求）；设置按钮里的歌曲名固定为白色",
   "publishedAt": "2026-12-15"
 }
