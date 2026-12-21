@@ -1,12 +1,12 @@
 {
-  "versionCode": 146,
-  "versionName": "1.0.39",
+  "versionCode": 153,
+  "versionName": "1.0.46",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.39/apk/M-IUI-1.0.39.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.39/M-IUI-1.0.39.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.46/apk/M-IUI-1.0.46.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.46/M-IUI-1.0.46.apk"
   ],
-  "size": 269517,
-  "sha256": "96efa07975f8fedc7b896377904ef872299790d0eda39fa2463e60394cf04215",
-  "notes": "推荐歌单移除 DJ 与抖音热歌两段（服务端也不再请求）；设置按钮里的歌曲名固定为白色",
-  "publishedAt": "2026-12-15"
+  "size": 273613,
+  "sha256": "c4d07db53ac3cd42fb460a1b89dfefd85a135bb05edfa8b532a6e493cba98f11",
+  "notes": "全部优化（1.0.46）\n\n【流畅度 / 发热】\n· 歌词滚动重写：行高位置一次测好缓存，滚动与播放时不再逐行强制重排，样式没变就不碰 DOM\n· 毛玻璃降载：滚动手势期间临时关闭 backdrop 采样，停手 260ms 自动恢复；遮罩层不再磨砂\n· 长列表（搜索结果 / 播放队列 / 推荐）离屏行跳过排版与绘制\n\n【耗电】\n· 通知不再每 1.2 秒重建：内容不变时只更新 MediaSession 播放位置，系统媒体卡自己刷进度\n· 原生看门狗播放时 1 秒一拍，暂停 / 空闲降到 3 秒\n· 后台日志改内存环形缓冲 + 2 秒异步落盘，不再每写一行重写整个文件\n\n【体验】\n· 蜂窝 / 省流量模式不再整首预载，只预取播放地址\n· 封面按需缩图（/api/cover?w=），同一张封面 33KB → 9.5KB，长列表内存明显下降\n· 切后台自动降渲染档（关模糊 / 停动画），回前台立刻恢复\n\n【清理】\n· 删除已下线的\"自然过渡 / 淡入淡出\"死代码约 180 行，音量恒为 1，不会再出现拖进度后变哑\n· 清除 0 引用的 CSS 规则块\n\n实测：PSS 115MB → 约 102MB，暂停 / 恢复 / 切歌 / 拖进度 / 断点续播全部回归通过。",
+  "publishedAt": "2026-12-21"
 }
