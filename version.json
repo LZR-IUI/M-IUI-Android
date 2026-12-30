@@ -1,12 +1,12 @@
 {
-  "versionCode": 161,
-  "versionName": "1.0.54",
+  "versionCode": 162,
+  "versionName": "1.0.55",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.54/apk/M-IUI-1.0.54.apk",
-    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.54/M-IUI-1.0.54.apk"
+    "https://cdn.jsdelivr.net/gh/LZR-IUI/M-IUI-Android@v1.0.55/apk/M-IUI-1.0.55.apk",
+    "https://github.com/LZR-IUI/M-IUI-Android/releases/download/v1.0.55/M-IUI-1.0.55.apk"
   ],
-  "size": 273613,
-  "sha256": "c8d91f1215e3b4acdff0ca03906569135f7f88ce93f64f14c889ae132cad38f5",
-  "notes": "1.0.54 完整版\n\n【收藏/歌单播不了】\n· 收藏这一刻就把当时能播的那条曲目记下来，下次重听先验一下就直接开播，不用再按歌名从头搜\n· 按名重匹配改成边搜边验：先确认能取到声音，再比相似度\n· 只认原曲：歌名后面的搞笑版、DJ版、伴奏、钢琴版之类的变体不再顶替原曲（以前会出现收藏《稻香》播成《稻香（搞笑版）》）\n· 标题里的音质后缀（晴天FLAC、夜曲 (mp3.2)）先去掉再比对，避免明明有原曲却判成搜不到\n· 播放前再验一次，真播不了就跳到下一首并提示\n· 修同一首歌被重复收进收藏的问题\n\n【搜索】\n· 搜索结果只显示能播的：边搜边验活，验不过的整条剔除\n\n【后台与耗电】\n· 后台空闲不再空转：后台时不再反复刷新界面，暂停时也不再每秒查系统有没有别的应用在出声\n· 常驻缓存超过 1GB 自动清理最旧的；预载地址 10 分钟过期，不会拿一条死地址去起播\n· 播放位置单独记：队列和位置分开存，位置 3 秒才写一次，断点续播更稳\n\n实测：收藏冷启动重听 44 毫秒；旧收藏首次重匹配 1 秒级（四源都没有原曲时才会慢一次，之后永久走快路径）。",
-  "publishedAt": "2026-12-29"
+  "size": 277709,
+  "sha256": "996b89542b67a48c52732eca898e2cdf504b68687472185e00d734489d0555e0",
+  "notes": "播放链路优化：预取头片 512KB 本地直起（起播不再等源站）、切歌前自动续期快过期的播放地址",
+  "publishedAt": "2026-12-30"
 }
